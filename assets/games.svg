@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+  <title id="title">Video games illustration</title>
+  <desc id="desc">A game controller with buttons and a glowing screen pattern.</desc>
+  <rect width="900" height="600" fill="#f1dcc0"/>
+  <circle cx="725" cy="120" r="78" fill="#c7473f"/>
+  <path d="M210 255 C255 195 345 205 395 245 H505 C555 205 645 195 690 255 C735 315 765 455 700 485 C650 510 605 445 565 410 H335 C295 445 250 510 200 485 C135 455 165 315 210 255 Z" fill="#24313a"/>
+  <path d="M315 310 V390 M275 350 H355" stroke="#fffaf1" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="595" cy="322" r="24" fill="#b83a35"/>
+  <circle cx="655" cy="352" r="24" fill="#c08b3f"/>
+  <circle cx="565" cy="382" r="24" fill="#3f7f74"/>
+  <rect x="392" y="305" width="116" height="78" rx="16" fill="#fffaf1"/>
+  <path d="M415 345 H485" stroke="#7c5b97" stroke-width="12" stroke-linecap="round"/>
+  <path d="M0 455 C125 430 260 475 390 448 C565 410 690 495 900 440 L900 600 L0 600 Z" fill="#7aa6a0"/>
+</svg>

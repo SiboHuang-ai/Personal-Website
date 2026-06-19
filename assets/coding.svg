@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+  <title id="title">Coding illustration</title>
+  <desc id="desc">A laptop screen showing code with a jade and red color palette.</desc>
+  <rect width="900" height="600" fill="#f4dfc4"/>
+  <rect x="170" y="120" width="560" height="330" rx="24" fill="#24313a"/>
+  <rect x="210" y="160" width="480" height="250" rx="10" fill="#fffaf1"/>
+  <path d="M125 475 H775 L720 530 H180 Z" fill="#24313a"/>
+  <path d="M315 240 L260 285 L315 330 M585 240 L640 285 L585 330" fill="none" stroke="#b83a35" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M480 225 L420 350" stroke="#3f7f74" stroke-width="18" stroke-linecap="round"/>
+  <path d="M300 200 H600 M275 375 H625" stroke="#c08b3f" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="220" cy="105" r="42" fill="#c7473f"/>
+  <circle cx="720" cy="90" r="58" fill="#7aa6a0"/>
+</svg>

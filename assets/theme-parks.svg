@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+  <title id="title">Theme park illustration</title>
+  <desc id="desc">A roller coaster, castle towers, and colorful flags.</desc>
+  <rect width="900" height="600" fill="#f6e7ce"/>
+  <circle cx="730" cy="120" r="70" fill="#c7473f"/>
+  <path d="M0 430 C120 390 210 460 330 420 C480 370 610 450 900 380 L900 600 L0 600 Z" fill="#7aa6a0"/>
+  <path d="M110 420 C250 190 455 190 600 420" fill="none" stroke="#24313a" stroke-width="18"/>
+  <path d="M170 420 L170 345 M275 420 L275 260 M385 420 L385 235 M500 420 L500 290 M595 420 L595 350" stroke="#24313a" stroke-width="10"/>
+  <path d="M660 430 L660 250 L715 190 L770 250 L770 430 Z" fill="#d7b878" stroke="#24313a" stroke-width="10"/>
+  <path d="M720 430 L720 205 L780 145 L840 205 L840 430 Z" fill="#c85d4e" stroke="#24313a" stroke-width="10"/>
+  <path d="M650 250 L715 190 L780 250 Z" fill="#f1c15f"/>
+  <path d="M710 205 L780 145 L850 205 Z" fill="#f1c15f"/>
+  <path d="M105 160 L105 260 M105 160 L170 190 L105 220" fill="none" stroke="#b83a35" stroke-width="9"/>
+  <path d="M250 125 L250 225 M250 125 L315 155 L250 185" fill="none" stroke="#3f7f74" stroke-width="9"/>
+  <circle cx="360" cy="310" r="22" fill="#b83a35"/>
+  <circle cx="410" cy="300" r="22" fill="#f1c15f"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+  <title id="title">Study illustration</title>
+  <desc id="desc">Books, notes, a pencil, and a bright study lamp.</desc>
+  <rect width="900" height="600" fill="#f4dfc4"/>
+  <circle cx="175" cy="115" r="76" fill="#c7473f"/>
+  <rect x="135" y="335" width="620" height="82" rx="14" fill="#24313a"/>
+  <rect x="160" y="260" width="560" height="82" rx="14" fill="#3f7f74"/>
+  <rect x="205" y="185" width="500" height="82" rx="14" fill="#c08b3f"/>
+  <path d="M230 162 L655 162 L610 95 L275 95 Z" fill="#fffaf1" stroke="#24313a" stroke-width="10"/>
+  <path d="M322 120 L560 120 M345 145 L540 145" stroke="#b83a35" stroke-width="10" stroke-linecap="round"/>
+  <path d="M690 125 C765 160 805 230 805 320" fill="none" stroke="#24313a" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="805" cy="335" r="64" fill="#f1c15f" stroke="#24313a" stroke-width="12"/>
+  <path d="M735 450 L850 450" stroke="#24313a" stroke-width="18" stroke-linecap="round"/>
+  <path d="M255 462 L640 462" stroke="#b83a35" stroke-width="14" stroke-linecap="round"/>
+</svg>

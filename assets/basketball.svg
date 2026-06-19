@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+  <title id="title">Basketball illustration</title>
+  <desc id="desc">A basketball court with a hoop and ball.</desc>
+  <rect width="900" height="600" fill="#eed4b2"/>
+  <rect x="0" y="255" width="900" height="345" fill="#b86d3b"/>
+  <path d="M0 430 H900 M450 255 V600" stroke="#fff2dc" stroke-width="10"/>
+  <circle cx="450" cy="430" r="92" fill="none" stroke="#fff2dc" stroke-width="10"/>
+  <rect x="560" y="110" width="215" height="145" rx="8" fill="#fffaf1" stroke="#24313a" stroke-width="12"/>
+  <rect x="628" y="150" width="82" height="58" fill="none" stroke="#b83a35" stroke-width="10"/>
+  <path d="M650 223 C685 255 730 255 765 223" fill="none" stroke="#b83a35" stroke-width="11"/>
+  <circle cx="250" cy="245" r="88" fill="#d46f31" stroke="#24313a" stroke-width="10"/>
+  <path d="M162 245 H338 M250 157 V333 M190 185 C250 240 250 250 190 305 M310 185 C250 240 250 250 310 305" stroke="#24313a" stroke-width="8" fill="none"/>
+</svg>
